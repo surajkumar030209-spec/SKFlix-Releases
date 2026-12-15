@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/surajkumar030209-spec/SKFlix-Releases/releases/download/v1.0.2/SKFlix-v1.0.2.apk",
-  "changelog": "SK Flix v1.0.2: Initial ad-free release with Liquid Glass UI, Media3 player, offline downloads, and OTA updates.",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/surajkumar030209-spec/SKFlix-Releases/releases/download/v1.0.3/SKFlix-v1.0.3.apk",
+  "changelog": "SK Flix v1.0.3: Initial ad-free release with Liquid Glass UI, Media3 player, offline downloads, and OTA updates.",
   "notice": ""
 }
